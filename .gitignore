@@ -1,0 +1,13 @@
+# Ignore huge Cubic folders and images
+/custom-root/
+/iso-root/
+/iso/
+/edits/
+/partition-*.img
+*.iso
+*.img
+
+# Ignore system caches
+*.log
+*.tmp
+*~

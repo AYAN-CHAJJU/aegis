@@ -1,0 +1,4 @@
+[org/gnome/desktop/interface]
+gtk-theme='Dracula'
+icon-theme='Numix-Circle'
+color-scheme='prefer-dark'
